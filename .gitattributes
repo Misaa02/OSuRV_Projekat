@@ -1,0 +1,30 @@
+* text=auto eol=lf
+
+*.c        text eol=lf
+*.h        text eol=lf
+*.sh       text eol=lf
+*.mk       text eol=lf
+Makefile   text eol=lf
+*.md       text eol=lf
+*.txt      text eol=lf
+*.scad     text eol=lf
+
+*.pdf      binary
+*.docx     binary
+*.odt      binary
+*.png      binary
+*.jpg      binary
+*.zip      binary
+*.tar.gz   binary
+
+
+*.stl      binary
+*.3mf      binary
+*.step     binary
+*.stp      binary
+*.f3d      binary
+*.f3z      binary
+*.ply      binary
+*.amf      binary
+*.blend    binary
+*.obj      binary
